@@ -1,10 +1,6 @@
-# AI-video-Assistant-with-RAG
-ClipScribe is an AI-powered video assistant using Retrieval-Augmented Generation (RAG) to understand video content and answer user queries with relevant, context-aware responses.
-
-
 # AI Video Assistant with RAG (AVAWR)
 
-An AI-powered video processing and Retrieval-Augmented Generation (RAG) assistant that downloads YouTube videos or processes local media files, transcribes audio in **English and Hinglish**, stores timestamped embeddings in a local vector database, and lets you chat with, summarize, and extract insights from video content.
+ClipScribe is an AI-powered video processing and Retrieval-Augmented Generation (RAG) assistant that downloads YouTube videos or processes local media files, transcribes audio in **English and Hinglish**, stores timestamped embeddings in a local vector database, and lets you chat with, summarize, and extract insights from video content.
 
 ---
 
